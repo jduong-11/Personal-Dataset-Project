@@ -2,8 +2,8 @@
 I've played baseball my whole life. My earliest memories of baseball aren't of playing baseball, but of going to Oakland Coliseum to watch my hometown team play another close game against the SF Giants. These memories have led me to ask: Why do some teams seem to win more at home than away, and what factors, such as elevation, region, and fan environment, might help predict which teams have a stronger advantage at home? To answer this, I examined MLB home and away records from the last 5 seasons and measured each team's home-field advantage as the difference between its home and away win percentages. I then tested whether a stadium's region, elevation, and fanbase toxicity could predict the size of that advantage. 
 
 ## Data Processing
-To get the MLB home and away records, I used TeamRankings, which gave me this data from the last 5 years. To get ![Uploading 
-
+To get the MLB home and away records, I used TeamRankings, which gave me this data from the last 5 years. The stadiums' elevation and average temperatures from the last 5 years I got from Baseball Savant's Statcast Park Factor leaderboard. To measure fan environment, I used Bleacher Report's 2018 ranking of MLB's most toxic fanbases. Finally, I assigned each team to a geographic region (East, North, South, or West) myself. 
+I copied all the information from  the websites onto an Excel sheet and then downloaded the CSV file. I then uploaded the CSV file to R so that I could create visualizations and analyze the data. When cleaning the data, I realized that 2 teams switched stadiums(Oakland/Sacramento Athletics & Tampa Bay Rays). With these teams, I just averaged the elevations of the 2 stadiums. 
 
 
 ## Analysis
