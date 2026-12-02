@@ -8,6 +8,7 @@ I copied all the information from  the websites onto an Excel sheet and then dow
 
 ## Analysis
 The visualizations below show the number of teams that had a higher win percentage at home versus away and the 5-number summary(including mean) of the difference column. As we can see, of the 30 MLB teams, 28 of them had a better home record than away, which would prove that there is a home team advantage. Looking at the 5-number summary, the middle 50% of the teams had between 3.5% and 8.35% more home wins than away wins. There were 2 teams, though, Houston and Washington, that had more away wins than home wins. 
+
 <img width="678" height="395" alt="Home_Team_Advantage_graph" src="https://github.com/user-attachments/assets/dc75d84b-701f-4843-9ba8-7aca0cfa9e74" />
 <img width="355" height="50" alt="Difference_5_number_summary" src="https://github.com/user-attachments/assets/3ccf1ce9-b936-4227-8578-ecff1dcc6366" />
 
