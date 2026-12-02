@@ -12,7 +12,8 @@ The visualizations below show the number of teams that had a higher win percenta
 <img width="678" height="395" alt="Home_Team_Advantage_graph" src="https://github.com/user-attachments/assets/dc75d84b-701f-4843-9ba8-7aca0cfa9e74" />
 <img width="355" height="50" alt="Difference_5_number_summary" src="https://github.com/user-attachments/assets/3ccf1ce9-b936-4227-8578-ecff1dcc6366" />
 
-Now, looking at how location affects home wins, the visualizations below show the boxplot distribution of the difference in home vs. away win percentage by stadium location. I wanted to see whether stadium location could predict a better or worse home winning percentage. Analyzing the boxplots, we can see that regions don't seem to be a good predictor because all the regions are very similar. The median differences for all regions are within 4.5 and 7, and every box overlaps almost completely, roughly covering the same 3-8 range. This means that since there is little variance between the different regions, it likely isn't a good predictor of the difference in home and away win percentages. When I created a linear model with regions as the predictors, I got a regression line of y = 5.12 + 0.8709N + .6800S + 0.9689W. The R² and adjusted R² were 0.008238 and -0.1062, respectively, which further proves the point that region isn't a good predictor of the difference. 
+Now, looking at how location affects home wins, the visualizations below show the boxplot distribution of the difference in home vs. away win percentage by stadium location. I wanted to see whether stadium location could predict a better or worse home winning percentage. Analyzing the boxplots, we can see that regions don't seem to be a good predictor because all the regions are very similar. The median differences for all regions are within 4.5 and 7, and every box overlaps almost completely, roughly covering the same 3-8 range. This means that since there is little variance between the different regions, it likely isn't a good predictor of the difference in home and away win percentages. When I created a linear model with regions as the predictors, I got a regression line of y = 5.12 + 0.8709N + .6800S + 0.9689W. The R² and adjusted R² were 0.008238 and -0.1062, respectively, which further proves the point that region isn't a good predictor of the difference.
+
 <img width="712" height="429" alt="Region_vs_Difference_Boxplots" src="https://github.com/user-attachments/assets/c181e65e-8a82-4ed7-8098-de79249356cd" />
 <img width="460" height="316" alt="Screenshot 2026-11-30 at 3 45 10 PM" src="https://github.com/user-attachments/assets/d60eec91-c2c3-47ae-a3ae-4716eb919dcc" />
 
@@ -21,4 +22,10 @@ The next two graphs show the linear relationship between home-field advantage (h
 <img width="722" height="433" alt="Screenshot 2026-12-02 at 1 05 51 PM" src="https://github.com/user-attachments/assets/9a9e3fdd-92f7-45c7-bf7f-059d3841473d" />
 <img width="718" height="434" alt="Screenshot 2026-12-02 at 1 05 37 PM" src="https://github.com/user-attachments/assets/4aa53ca1-ec80-4794-a8e6-4e3d3bf8a333" />
 
+Finally, below is the difference vs. fanbase toxicity graph. The slope is slightly negative (-0.06), which would suggest that a more toxic fanbase would have a slightly larger home-field advantage. However, toxicity only explains around 2% of the variation, and the data points, again, seem to be very random. The direction does match the idea that a hostile crowd would help the home team, but the data doesn't support it. It's also worth noting that this toxicity ranking is from 2018, and it doesn't reflect the fanbase over the 5-year window from 2021-2026. 
 
+<img width="714" height="435" alt="Difference_vs_Toxicity_graph" src="https://github.com/user-attachments/assets/a8d388b9-32af-4393-a898-bf83e6602ed6" />
+
+## Conclusion
+
+Overall, the data from the last 5 years does show that home-field advantage is a thing; however, region, elevation, temperature, and fanbase toxicity are not very good predictors of a home-field advantage. 
